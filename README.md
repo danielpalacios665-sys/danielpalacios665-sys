@@ -29,7 +29,6 @@ Actualmente curso el tecnólogo en Análisis y Desarrollo de Software (ADSO) en 
 
 | Proyecto | Qué es | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| Instantes | Landing y catálogo web para un negocio de eventos, decoraciones y regalos: servicios, catálogo y contacto por WhatsApp | HTML · CSS · JavaScript | [Repo](https://github.com/danielpalacios665-sys/INSTANTES) · [Demo](https://danielpalacios665-sys.github.io/INSTANTES/) |
 | Validador de interfaces de red por SSH | Herramienta de consola de solo lectura: estado, potencia óptica, contadores de errores/CRC, OSPF y condiciones ambientales, con soporte para bastiones y lotes | Python · Paramiko · Netmiko · Rich | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
 | Automatización de documentación de eventos de red | Reglas configurables para clasificar eventos, procesamiento continuo e histórico y modo de simulación | Python · APIs REST · SQLite | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
 | Automatización de extracción y procesamiento de datos | Extracción de información desde portales, cálculo de tiempos, generación de reportes y exportación a Excel, con interfaz gráfica | Python · Selenium · Tkinter · pytest | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
