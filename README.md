@@ -1,6 +1,6 @@
 <h1 align="center">Daniel Stivens Palacios Ramirez</h1>
 
-<p align="center"><b>Analista de Sistemas y Redes · Monitoreo NOC · Automatización de procesos</b></p>
+<p align="center"><b>Analista de Sistemas y Redes · Monitoreo de red · Automatización con Python</b></p>
 
 <p align="center">
   <a href="https://zippy-pasca-a5407a.netlify.app">Portafolio</a> ·
@@ -12,31 +12,29 @@
 
 ## Sobre mí
 
-Profesional en tecnologías de la información con más de cuatro años de experiencia en monitoreo NOC, soporte técnico y desarrollo de herramientas de automatización. Combino mi trayectoria en infraestructura de redes y telecomunicaciones con la creación de soluciones automatizadas para optimizar flujos de trabajo operativos.
+Analista de sistemas y redes con más de cuatro años de experiencia en monitoreo de redes de telecomunicaciones, soporte técnico y automatización de procesos. Combino el trabajo de infraestructura y operación con el desarrollo de herramientas en Python que reducen tareas manuales y ordenan la información.
 
-Actualmente trabajo en UFINET (Colombia) monitoreando la red backbone y curso el tecnólogo en Análisis y Desarrollo de Software (ADSO) en el SENA. Estoy en Cali, Valle del Cauca, Colombia.
+Actualmente curso el tecnólogo en Análisis y Desarrollo de Software (ADSO) en el SENA. Estoy en Cali, Valle del Cauca, Colombia.
 
 ## Stack y especialidades
 
-- **Automatización:** Python (Selenium, Playwright, Paramiko/Netmiko, pytest), Tkinter y Streamlit, integración de APIs REST, n8n e inteligencia artificial aplicada a procesos.
-- **Redes y NOC:** monitoreo y análisis de eventos en red backbone, enrutamiento (OSPF, VLANs), análisis de tráfico, radioenlaces y cableado estructurado. Formación CCNA (Cisco).
-- **Datos y web:** PostgreSQL, SQLite, MySQL y Oracle; HTML, CSS, JavaScript, PHP y Tailwind. Prototipado y diseño de interfaces (UI/UX) en Figma.
+- **Automatización:** Python (Selenium, Playwright, Paramiko, Netmiko, pytest), Tkinter y Streamlit, integración de APIs REST, n8n.
+- **Redes:** monitoreo de red, enrutamiento (OSPF, VLANs), análisis de tráfico, radioenlaces y cableado estructurado. Formación CCNA (Cisco).
+- **Datos y web:** PostgreSQL, SQLite, MySQL y Oracle; HTML, CSS, JavaScript, PHP y Tailwind.
+- **Diseño:** prototipado y diseño de interfaces (UI/UX) en Figma.
 
 ---
 
-## Proyectos destacados
+## Proyectos
 
 | Proyecto | Qué es | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| Gestión y cierre de tickets NOC | Automatización en Microsoft Dynamics 365: extrae resoluciones, documenta el restablecimiento, calcula tiempos imputables y genera reportes de cierre en Excel, con interfaz gráfica | Python · Selenium · Tkinter · pytest | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Procesamiento de alarmas y afectaciones | Clasifica fallas de múltiples fabricantes (cortes, saturación, atenuación, reinicios e intermitencias) y genera plantillas de incidencia para su carga automatizada, con historial y exportación CSV | Python · Selenium · PostgreSQL · Tkinter | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Clasificación de alarmas en Spectrum | Consulta, clasifica y documenta alarmas en DX NetOps Spectrum vía API REST, con reglas configurables, procesamiento continuo e histórico y modo de simulación | Python · API REST · Spectrum · pytest | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Alarmas de energía en el NOC | Automatiza el procesamiento de alarmas de energía: creación de tickets, notificaciones por WhatsApp Web y respaldo local con base de datos cifrada | Python · SQLite · Fernet · WhatsApp Web | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Validador de interfaces por SSH | Herramienta de solo lectura que valida estado, potencia óptica, contadores de errores/CRC, OSPF y condiciones ambientales; soporta bastiones, lotes y modo offline | Python · Paramiko · Netmiko · Rich | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Generador de relevo NOC | Genera y ordena el relevo de turno y apoya la revisión de tickets antes del cierre, con revisión manual asistida desde una interfaz gráfica | Python · Tkinter · pytest | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
-| Instantes (Quibdó) | Landing y catálogo web para un negocio de eventos, decoraciones y regalos en Quibdó, Chocó: servicios, catálogo y contacto por WhatsApp | HTML · CSS · JavaScript | [Repo](https://github.com/danielpalacios665-sys/INSTANTES) · [Demo](https://danielpalacios665-sys.github.io/INSTANTES/) |
+| Instantes | Landing y catálogo web para un negocio de eventos, decoraciones y regalos: servicios, catálogo y contacto por WhatsApp | HTML · CSS · JavaScript | [Repo](https://github.com/danielpalacios665-sys/INSTANTES) · [Demo](https://danielpalacios665-sys.github.io/INSTANTES/) |
+| Validador de interfaces de red por SSH | Herramienta de consola de solo lectura: estado, potencia óptica, contadores de errores/CRC, OSPF y condiciones ambientales, con soporte para bastiones y lotes | Python · Paramiko · Netmiko · Rich | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
+| Automatización de documentación de eventos de red | Reglas configurables para clasificar eventos, procesamiento continuo e histórico y modo de simulación | Python · APIs REST · SQLite | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
+| Automatización de extracción y procesamiento de datos | Extracción de información desde portales, cálculo de tiempos, generación de reportes y exportación a Excel, con interfaz gráfica | Python · Selenium · Tkinter · pytest | [Portafolio](https://zippy-pasca-a5407a.netlify.app/#proyectos) |
 
-\* Los proyectos NOC son herramientas de uso interno desarrolladas en UFINET: su código es privado y el detalle público está en mi portafolio.
+Algunos proyectos son privados por acuerdos de confidencialidad; el detalle que puedo compartir está en mi portafolio.
 
 ---
 
